@@ -1,0 +1,54 @@
+# Design Lab
+
+A Codex skill for turning a design brief into researched, interactive website and application proposals.
+
+## Workflow
+
+1. Clarify the product, audience, primary actions, style and constraints.
+2. Research relevant live products, UX patterns, visual references, palettes and typography.
+3. Build coherent design proposals informed by specific sources.
+4. Present them in a runnable preview with a floating bottom navigator.
+5. Compare directions, record feedback and choose what to develop.
+
+The navigator includes previous/next navigation, proposal names and counters, Desktop/Mobile views, research details, comparison, comments, saved elements and direction selection. Local previews keep review state in the browser and offer a copy/export summary to share with the agent.
+
+This repository contains skill instructions and a research source catalog. The agent builds a project-specific preview when the skill is used; there is no prebuilt application or hosted service in this repository.
+
+## Install
+
+Clone this repository into your Codex skills directory:
+
+```sh
+mkdir -p "${CODEX_HOME:-$HOME/.codex}/skills"
+git clone https://github.com/apodimi/design-lab.git "${CODEX_HOME:-$HOME/.codex}/skills/design-lab"
+```
+
+Start a new Codex session after installation so the skill can be discovered. If the destination already exists, inspect it before updating rather than overwriting it.
+
+## Use
+
+```text
+$design-lab Design an onboarding flow for a tutoring-center management app.
+```
+
+```text
+$design-lab Redesign our analytics dashboard. Keep the existing brand and compare two directions.
+```
+
+```text
+$design-lab Θέλω να σχεδιάσουμε μια landing page για την εφαρμογή μου.
+```
+
+Automatic discovery is enabled by default. Existing context is reused; you will be asked about decisions that are still missing.
+
+## Capabilities and optional integrations
+
+For the complete workflow, the host agent needs web research, file creation, frontend implementation and browser preview capabilities. Follow the host's permissions and tool availability. If a capability is unavailable, the agent should explain the gap rather than claim research or preview verification it could not perform.
+
+Design Lab can coordinate installed design skills such as Refero Design, Impeccable, UI UX Pro Max and motion or accessibility specialists. See [optional integrations](references/design-skills.md). They are not included or required; the core workflow can run with the host's available tools. No paid accounts, MCP servers or API keys are bundled. Some research sources restrict access; use accessible alternatives where needed.
+
+See the [source catalog](references/sources.md) and [preview requirements](references/presentation.md) for details. Examples are not endorsements of every design pattern in a gallery. Research findings should inform the specific audience and task.
+
+## License
+
+[MIT](LICENSE). Third-party fonts, components, images and reference designs retain their own licenses. This repository does not redistribute the optional skills or third-party assets.

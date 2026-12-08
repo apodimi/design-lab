@@ -1,0 +1,40 @@
+---
+name: design-lab
+description: Clarify the design brief, research UX and visual references in depth, and present website or app design proposals in an interactive preview with a bottom navigator. Coordinate available design skills for design and redesign requests.
+---
+
+# Design Lab
+
+## Clarify the brief first
+
+When invoked for design work, start a short conversation to understand what the user wants to build. Ask focused questions about missing decisions that materially affect the design, using existing conversation and project context rather than asking the user to repeat it. Cover the product or page, intended audience and main user action, required screens or flows, platform, existing brand or references, preferred or disliked aesthetics, and practical constraints as relevant. Group related questions and use simple choices when helpful; avoid an exhaustive questionnaire.
+
+Wait for answers to questions that determine the brief before choosing a direction or starting the deep research. Continue independent inspection of existing project context while waiting. When the user has already supplied a complete brief, summarize that understanding instead of repeating questions. If the user delegates choices, make and state reasonable assumptions.
+
+## Research before design
+
+After clarifying the brief, conduct in-depth research relevant to the product, audience, platform and requested scope. Use existing project context and user references. Preserve an established design system when the task calls for it. Scale research to the change; a small adjustment needs focused research rather than a full exploration.
+
+Research comparable products and relevant live experiences alongside curated galleries. Explore UX and flows, visual composition, color, typography and accessibility as relevant to the brief. Depth means inspecting useful examples and explaining decisions, rather than collecting large lists of links. Compare plausible approaches and use the findings to create distinct, coherent proposals when alternatives are appropriate. Do not prescribe a fixed number of proposals; follow the user's scope or choose a useful number for comparison.
+
+Read [sources](references/sources.md) and select appropriate sources. Do not visit every source by default. Inspect actual reference pages and, for visual conclusions, their screenshots or rendered interfaces. Follow links to live products when useful to understand responsive layouts and interactions.
+
+Distinguish visual inspiration, observed product patterns, UX research and accessibility requirements. A gallery example or UX heuristic alone does not establish that a design works for this project's users. Do not claim user testing has occurred from desk research.
+
+Return a concise research synthesis with specific reference links, what each contributes, and the proposed application to this project: layout, hierarchy, typography, color roles, navigation or interaction. Explain relevant tradeoffs. If sources are inaccessible or require unavailable account access, disclose the gap and use accessible alternatives; do not imply they were inspected.
+
+For color, propose functional roles and actual values rather than loose swatches. Check contrast on the combinations used. For typography, check language coverage, including Greek when relevant, and font licensing before adopting a font.
+
+## Present designs with a bottom navigator
+
+Present design results as a runnable interactive preview with a bottom navigator, following [presentation requirements](references/presentation.md). Show the actual proposed page or screen at a readable scale. A text report or a board of miniature screenshots alone does not satisfy this presentation preference.
+
+Keep research findings concise and available alongside the preview, with source links and the rationale for each proposal. Open or supply a working preview entry point and verify that the navigation and demonstrated interactions function before delivery. Build within the available workspace and tools; external publication is not implied.
+
+## Use existing design skills
+
+Consult [available design skills](references/design-skills.md). Read the relevant skill instructions before applying them. Select skills by the actual task rather than loading the full catalog. Respect each skill's invocation rules, the user's chosen direction and the authorized scope.
+
+These skills are optional integrations, not bundled dependencies. Discover what is installed in the current environment. If an integration is missing, carry out the research and design workflow with available capabilities; do not claim to have used the missing skill. Do not install dependencies, buy access or change tool configuration without user authorization. If no browsing, rendering or file-generation capability is available, explain the concrete limitation and provide the useful portion that can be completed without inventing research or a working preview.
+
+Use the research to inform the requested design work. Do not make a new approval gate mandatory for ordinary reversible work.

@@ -2,13 +2,15 @@
 
 ## Presentation pattern
 
-Show a complete readable interface, with a floating navigator centered near the bottom. Use a dark surface when it provides appropriate separation from the preview. The navigator has a short preview note when useful, a previous arrow, a current/total counter with a descriptive title, a next arrow, and an "Από την αρχή" (restart) control.
+Show a complete readable interface filling the browser viewport edge to edge, with a floating navigator centered near the bottom. Use a dark surface when it provides appropriate separation from the preview. The navigator has a short preview note when useful, a previous arrow, a current/total counter with a descriptive title, a next arrow, and an "Από την αρχή" (restart) control.
 
 This establishes the presentation mechanism, not the product's visual style. Match the design proposals to the brief. Localize presentation labels to the user's language; Greek labels below are examples.
 
 ## Preview behavior
 
 - Render one proposal or preview step at a time, large enough to judge typography, spacing and hierarchy. Support scrolling for content taller than the viewport.
+- Use the full browser width and at least the full viewport height for the default preview. Remove default body margins and avoid presentation-level max-width wrappers, outer padding, cards, browser/device frames or fixed-height inset scroll containers. The proposed product may retain its own intentional content widths and spacing.
+- If an iframe is needed for isolation, make it borderless and fill the available viewport without a surrounding frame. Keep the navigator floating above the preview; do not shrink the page into a panel to make room for it. Provide bottom scroll clearance so the final content remains reachable above the navigator.
 - Keep the navigator visible near the bottom and centered on desktop. Include previous/next controls and a label such as "2 / 3 · Η επιχείρηση στο επίκεντρο" so the current item is clear.
 - Use descriptive names for proposals. If navigation switches between design alternatives, say so. If it switches between screens or flow steps, label those accordingly. Distinguish presentation navigation from progress indicators inside the product being demonstrated.
 - Make the restart control return to the first preview item and reset preview-owned demo state predictably. Preserve review comments, saved elements and the chosen direction. Do not clear unrelated application data.
@@ -21,7 +23,7 @@ This establishes the presentation mechanism, not the product's visual style. Mat
 
 Keep the main bar compact: previous/next arrows, proposal name and current/total counter, Desktop/Mobile viewport controls, "Επιλέγω αυτή", and an entry point for "Λεπτομέρειες & feedback". Place restart and secondary tools in the expanded panel when needed to prevent crowding. Adapt placement on narrow screens while retaining access to all controls.
 
-- **Desktop / Mobile:** render the proposal at the selected layout width so responsive behavior can be judged. Do not merely scale down a desktop screenshot. If a simulated viewport is used, make the content respond to its width.
+- **Desktop / Mobile:** Desktop uses the full available browser viewport. On a narrow browser, the default preview naturally responds to that width. Only explicit Mobile simulation on a wider browser may constrain the preview to a mobile width; do not add a decorative device frame. Make the content respond to the selected width rather than scaling down a desktop screenshot. Returning to Desktop restores the full-page preview.
 - **Why this design:** open a panel with the proposal's rationale, palette and functional color roles, typography and linked research references.
 - **Compare:** when there are multiple proposals, allow selection of two for side-by-side comparison at usable desktop widths. At narrow widths, offer an understandable stacked or toggle view. Label both proposals and attach feedback to the correct one.
 - **Feedback:** provide "Μου αρέσει" and "Θέλει αλλαγές" with a comment field scoped to the current proposal. Make the saved status visible.
@@ -40,4 +42,4 @@ Keep supporting research available in an accompanying note or an accessible deta
 
 ## Verification
 
-Inspect the rendered preview at desktop and mobile widths. Exercise previous, next, endpoint behavior and restart; check the counter and title match the visible item. Verify viewport switching, details, comparison when available, feedback, kept elements, direction selection and review summary copy/export. Check review state survives navigation and demo restart, and reload when persistence is supported. Verify demonstrated primary actions, focus visibility and that the navigator does not obstruct content. Report any verification that could not be completed.
+Inspect the rendered preview at desktop and mobile widths. Confirm the default preview fills the browser width and height without presentation-level gutters or a boxed container, and that returning from Mobile simulation or comparison restores that layout. Exercise previous, next, endpoint behavior and restart; check the counter and title match the visible item. Verify viewport switching, details, comparison when available, feedback, kept elements, direction selection and review summary copy/export. Check review state survives navigation and demo restart, and reload when persistence is supported. Verify demonstrated primary actions, focus visibility and that the navigator does not obstruct content. Report any verification that could not be completed.

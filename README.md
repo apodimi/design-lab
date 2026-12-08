@@ -7,10 +7,10 @@ A Codex skill for turning a design brief into researched, interactive website an
 1. Clarify the product, audience, primary actions, style and constraints.
 2. Research relevant live products, UX patterns, visual references, palettes and typography.
 3. Build coherent design proposals informed by specific sources.
-4. Present them in a runnable preview with a floating bottom navigator.
+4. Present them in a runnable, full-page preview with a floating bottom navigator.
 5. Compare directions, record feedback and choose what to develop.
 
-The navigator includes previous/next navigation, proposal names and counters, Desktop/Mobile views, research details, comparison, comments, saved elements and direction selection. Local previews keep review state in the browser and offer a copy/export summary to share with the agent.
+The preview fills the browser viewport edge to edge, without a presentation container or device frame. The navigator floats above it and includes previous/next navigation, proposal names and counters, Desktop/Mobile views, research details, comparison, comments, saved elements and direction selection. Local previews keep review state in the browser and offer a copy/export summary to share with the agent.
 
 This repository contains skill instructions and a research source catalog. The agent builds a project-specific preview when the skill is used; there is no prebuilt application or hosted service in this repository.
 

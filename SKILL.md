@@ -27,7 +27,7 @@ For color, propose functional roles and actual values rather than loose swatches
 
 ## Present designs with a bottom navigator
 
-Present design results as a runnable interactive preview with a bottom navigator, following [presentation requirements](references/presentation.md). Show the actual proposed page or screen at a readable scale. A text report or a board of miniature screenshots alone does not satisfy this presentation preference.
+Present design results as a runnable interactive preview that fills the browser viewport edge to edge, with a floating bottom navigator, following [presentation requirements](references/presentation.md). Render the actual proposed page or screen directly on the full-page canvas, without a constrained presentation container. A text report or a board of miniature screenshots alone does not satisfy this presentation preference.
 
 Keep research findings concise and available alongside the preview, with source links and the rationale for each proposal. Open or supply a working preview entry point and verify that the navigation and demonstrated interactions function before delivery. Build within the available workspace and tools; external publication is not implied.
 

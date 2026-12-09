@@ -6,7 +6,7 @@ A Codex skill for turning a design brief into researched, interactive website an
 
 1. Clarify the product, audience, primary actions, style and constraints.
 2. Research relevant live products, UX patterns, visual references, palettes and typography.
-3. Build coherent design proposals informed by specific sources.
+3. Show the research synthesis, then build distinct proposals with explicit visual foundations.
 4. Present them in a runnable, full-page preview with a floating bottom navigator.
 5. Compare directions, record feedback and choose what to develop.
 
@@ -48,6 +48,8 @@ For the complete workflow, the host agent needs web research, file creation, fro
 Design Lab can coordinate installed design skills such as Refero Design, Impeccable, UI UX Pro Max and motion or accessibility specialists. See [optional integrations](references/design-skills.md). They are not included or required; the core workflow can run with the host's available tools. No paid accounts, MCP servers or API keys are bundled. Some research sources restrict access; use accessible alternatives where needed.
 
 See the [source catalog](references/sources.md) and [preview requirements](references/presentation.md) for details. Examples are not endorsements of every design pattern in a gallery. Research findings should inform the specific audience and task.
+
+For new visual directions, the [research quality checks](references/research-quality.md) distinguish visual foundations from functional references and help prevent cosmetic variants from being presented as separate researched concepts. Full-page presentation applies from the first preview, without a separate lab masthead or bottom tray reducing the page.
 
 ## License
 

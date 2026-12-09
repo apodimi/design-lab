@@ -23,6 +23,8 @@ Distinguish visual inspiration, observed product patterns, UX research and acces
 
 Return a concise research synthesis with specific reference links, what each contributes, and the proposed application to this project: layout, hierarchy, typography, color roles, navigation or interaction. Explain relevant tradeoffs. If sources are inaccessible or require unavailable account access, disclose the gap and use accessible alternatives; do not imply they were inspected.
 
+For new visual directions or a substantial redesign, read [research quality and direction checks](references/research-quality.md) before implementation. Show the research synthesis before building proposals; a list of concept names or a set of generic product references is not a substitute for visual research. When the user requests many alternatives, research enough distinct visual foundations to support that breadth instead of multiplying a small set of layouts.
+
 For color, propose functional roles and actual values rather than loose swatches. Check contrast on the combinations used. For typography, check language coverage, including Greek when relevant, and font licensing before adopting a font.
 
 ## Present designs with a bottom navigator
@@ -30,6 +32,8 @@ For color, propose functional roles and actual values rather than loose swatches
 Present design results as a runnable interactive preview that fills the browser viewport edge to edge, with a floating bottom navigator, following [presentation requirements](references/presentation.md). Render the actual proposed page or screen directly on the full-page canvas, without a constrained presentation container. A text report or a board of miniature screenshots alone does not satisfy this presentation preference.
 
 Keep research findings concise and available alongside the preview, with source links and the rationale for each proposal. Open or supply a working preview entry point and verify that the navigation and demonstrated interactions function before delivery. Build within the available workspace and tools; external publication is not implied.
+
+Carry explicit presentation preferences forward through revisions. Full-page presentation is the default from the first preview, not a refinement to defer until after visual design. If the user rejects the directions as generic or insufficiently researched, revisit the references and the decisions they support before generating more variants. If the user asks only for research, present the inspected references without changing the prototypes.
 
 ## Use existing design skills
 

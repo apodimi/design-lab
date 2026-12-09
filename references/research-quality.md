@@ -23,6 +23,8 @@ Do not treat this as an automatic approval gate. If research-only or reference s
 
 For each proposed direction, record a compact reference lock before coding: the primary visual foundation, the traits to preserve, bounded secondary influences, the media strategy and the meaningful difference from the other directions. This can live in the preview details or a project note; no extra document is required.
 
+Use the [project material and feedback guidance](project-context.md) to turn those traits into a design for this brief. Show how the project's actual content changes the result. Inspecting more references does not replace that synthesis, and an approved interaction can be carried into an otherwise new visual direction.
+
 There is no fixed reference quota or one-source-per-direction rule. Reuse a source where its role genuinely applies. A request for ten directions still requires ten defensible directions: do not stretch three references into ten names and claim equivalent research depth. Expand research to fill the missing visual foundations and disclose remaining gaps.
 
 ## Check that alternatives are actually different

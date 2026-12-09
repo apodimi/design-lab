@@ -11,6 +11,8 @@ When invoked for design work, start a short conversation to understand what the 
 
 Wait for answers to questions that determine the brief before choosing a direction or starting the deep research. Continue independent inspection of existing project context while waiting. When the user has already supplied a complete brief, summarize that understanding instead of repeating questions. If the user delegates choices, make and state reasonable assumptions.
 
+Before choosing a visual direction, inspect available project assets and carry forward the user's feedback using [project material and feedback](references/project-context.md). Keep project-specific preferences in the project; generalize only the reusable method into the skill.
+
 ## Research before design
 
 After clarifying the brief, conduct in-depth research relevant to the product, audience, platform and requested scope. Use existing project context and user references. Preserve an established design system when the task calls for it. Scale research to the change; a small adjustment needs focused research rather than a full exploration.
@@ -32,6 +34,8 @@ For color, propose functional roles and actual values rather than loose swatches
 Present design results as a runnable interactive preview that fills the browser viewport edge to edge, with a floating bottom navigator, following [presentation requirements](references/presentation.md). Render the actual proposed page or screen directly on the full-page canvas, without a constrained presentation container. A text report or a board of miniature screenshots alone does not satisfy this presentation preference.
 
 Keep research findings concise and available alongside the preview, with source links and the rationale for each proposal. Open or supply a working preview entry point and verify that the navigation and demonstrated interactions function before delivery. Build within the available workspace and tools; external publication is not implied.
+
+For standalone previews, the optional [preview shell](references/preview-shell.md) supplies navigation, comparison and local review storage. Reuse its presentation mechanics when helpful; design the actual project pages independently. It is not a product theme or a substitute for the proposed interface.
 
 Carry explicit presentation preferences forward through revisions. Full-page presentation is the default from the first preview, not a refinement to defer until after visual design. If the user rejects the directions as generic or insufficiently researched, revisit the references and the decisions they support before generating more variants. If the user asks only for research, present the inspected references without changing the prototypes.
 

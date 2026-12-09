@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Design Lab</title>
+  <link rel="stylesheet" href="shell.css">
+  <script src="config.js" defer></script>
+  <script src="shell.js" defer></script>
+</head>
+<body>
+  <p id="setupError" role="alert" hidden></p>
+  <main id="stage" aria-label="Design preview">
+    <div class="frame-wrap"><div id="frameLabel" class="frame-label"></div><iframe id="preview" title="Current proposal"></iframe></div>
+    <div class="frame-wrap" id="comparison" hidden><div id="secondLabel" class="frame-label"></div><iframe id="second" title="Comparison proposal"></iframe></div>
+  </main>
+  <nav class="navigator" aria-label="Design alternatives">
+    <div class="direction-controls">
+      <button id="prev" aria-label="Previous proposal">←</button>
+      <div class="current"><span id="counter"></span><strong id="name"></strong></div>
+      <button id="next" aria-label="Next proposal">→</button>
+    </div>
+    <div class="viewport-controls" aria-label="Preview width"><button id="desktop" aria-pressed="true">Desktop</button><button id="mobile" aria-pressed="false">Mobile</button></div>
+    <button id="choose" aria-pressed="false">Choose this</button>
+    <button id="details" aria-haspopup="dialog">Details & feedback ↗</button>
+  </nav>
+  <dialog id="panel" aria-labelledby="panelTitle">
+    <div class="panel-top"><h2 id="panelTitle">Details & feedback</h2><button id="closePanel" aria-label="Close details">×</button></div>
+    <div id="rationale"></div>
+    <section class="review">
+      <h3>Your review</h3>
+      <div class="opinions"><button id="like" aria-pressed="false">Like</button><button id="change" aria-pressed="false">Needs changes</button></div>
+      <label for="comment">Comments on this proposal</label><textarea id="comment" rows="3"></textarea>
+      <label for="keep">Elements to keep from this proposal</label><textarea id="keep" rows="2"></textarea>
+      <p id="saved" role="status"></p>
+      <p class="note">Reviews stay in this browser. They are not sent to the agent. Copy or export to share them. Selection records a design preference.</p>
+    </section>
+    <section><h3>Compare</h3><label for="compareSelect">Show beside the current proposal</label><select id="compareSelect"><option value="">No comparison</option></select><p class="note">On narrow screens the two labeled pages are stacked.</p></section>
+    <section><h3>All proposals</h3><div id="allDirections"></div></section>
+    <section class="tools"><button id="restart">Restart preview</button><button id="export">Export review</button><button id="copy">Copy review</button></section>
+    <p id="toolStatus" role="status"></p>
+  </dialog>
+</body>
+</html>

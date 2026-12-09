@@ -11,6 +11,7 @@ This establishes the presentation mechanism, not the product's visual style. Mat
 - Render one proposal or preview step at a time, large enough to judge typography, spacing and hierarchy. Support scrolling for content taller than the viewport.
 - Use the full browser width and at least the full viewport height for the default preview. Remove default body margins and avoid presentation-level max-width wrappers, outer padding, cards, browser/device frames or fixed-height inset scroll containers. The proposed product may retain its own intentional content widths and spacing.
 - If an iframe is needed for isolation, make it borderless and fill the available viewport without a surrounding frame. Keep the navigator floating above the preview; do not shrink the page into a panel to make room for it. Provide bottom scroll clearance so the final content remains reachable above the navigator.
+- Do not add a separate presentation masthead or a full-width bottom tray that reduces the proposal's viewport. Put lab branding, research and secondary controls in the floating navigator or its details panel. Keep explicit full-page preferences through proposal changes and later revisions.
 - Keep the navigator visible near the bottom and centered on desktop. Include previous/next controls and a label such as "2 / 3 · Η επιχείρηση στο επίκεντρο" so the current item is clear.
 - Use descriptive names for proposals. If navigation switches between design alternatives, say so. If it switches between screens or flow steps, label those accordingly. Distinguish presentation navigation from progress indicators inside the product being demonstrated.
 - Make the restart control return to the first preview item and reset preview-owned demo state predictably. Preserve review comments, saved elements and the chosen direction. Do not clear unrelated application data.
@@ -39,6 +40,8 @@ Provide a way to revisit and edit recorded feedback and kept elements. Avoid add
 For each direction, provide a concise name, the reason it fits the audience and task, and the references informing it. Explain useful differences between alternatives, such as hierarchy, navigation, density, typography or palette. Color swaps alone are not distinct design directions.
 
 Keep supporting research available in an accompanying note or an accessible details view without crowding the full-size design preview. Use links to specific examples actually inspected, and distinguish unverified suggestions from inspected references.
+
+The reference lock should remain recognizable in the rendered proposal. Apply the [research quality checks](research-quality.md) to visual differences as well as the interaction checks below; working controls alone do not establish that the designs fulfill the brief.
 
 ## Verification
 

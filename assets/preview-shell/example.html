@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shell wiring example</title>
+  <script src="preview-bridge.js" defer></script>
+  <style>
+    *{box-sizing:border-box}body{margin:0;padding:32px;font:16px/1.6 system-ui,sans-serif;color:#202428;background:white}main{max-width:900px;margin:auto}h1{font-size:clamp(28px,5vw,48px);line-height:1.15}input,button{font:inherit;padding:12px;max-width:100%}input{width:100%;margin-bottom:20px}ul{list-style:none;padding:0;display:grid;gap:16px}li{padding:24px;border:1px solid #aeb8c1}body[data-view=grid] ul{grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr))}button{cursor:pointer;min-height:44px}button:focus-visible,input:focus-visible{outline:3px solid #3475df;outline-offset:3px}[hidden]{display:none!important}footer{margin-top:60px}
+  </style>
+</head>
+<body>
+  <main>
+    <p>PREVIEW SHELL DEMONSTRATION</p>
+    <h1>Replace this page with your project design.</h1>
+    <p>This neutral example exercises navigation, comparison and review. It is not a researched visual proposal.</p>
+    <label for="search">Filter example items</label><input id="search" type="search">
+    <ul><li>Example one</li><li>Example two</li><li>Example three</li><li>Example four</li></ul>
+    <p id="results" role="status">4 example items</p>
+    <footer><button id="action">Try a local action</button><p id="actionStatus" role="status"></p></footer>
+  </main>
+  <script>
+    document.body.dataset.view = new URLSearchParams(location.search).get('view') === 'grid' ? 'grid' : 'list';
+    document.querySelector('#search').oninput = event => {
+      let count = 0;
+      document.querySelectorAll('li').forEach(item => { item.hidden = !item.textContent.toLowerCase().includes(event.target.value.toLowerCase()); if (!item.hidden) count++; });
+      document.querySelector('#results').textContent = count + ' example items';
+    };
+    document.querySelector('#action').onclick = () => { document.querySelector('#actionStatus').textContent = 'Local demo action complete.'; };
+  </script>
+</body>
+</html>

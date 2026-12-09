@@ -6,6 +6,8 @@ Show a complete readable interface filling the browser viewport edge to edge, wi
 
 This establishes the presentation mechanism, not the product's visual style. Match the design proposals to the brief. Localize presentation labels to the user's language; Greek labels below are examples.
 
+The optional [preview shell](preview-shell.md) implements these presentation mechanics for standalone, same-origin pages. Adapt it to the host project where useful. Its example pages demonstrate the shell only and are not design proposals to present as finished work.
+
 ## Preview behavior
 
 - Render one proposal or preview step at a time, large enough to judge typography, spacing and hierarchy. Support scrolling for content taller than the viewport.

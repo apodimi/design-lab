@@ -4,7 +4,7 @@ A Codex skill for turning a design brief into researched, interactive website an
 
 ## Workflow
 
-1. Clarify the product, audience, primary actions, style and constraints.
+1. Clarify the product, audience, primary actions, style and constraints; inspect supplied material and existing feedback.
 2. Research relevant live products, UX patterns, visual references, palettes and typography.
 3. Show the research synthesis, then build distinct proposals with explicit visual foundations.
 4. Present them in a runnable, full-page preview with a floating bottom navigator.
@@ -12,7 +12,7 @@ A Codex skill for turning a design brief into researched, interactive website an
 
 The preview fills the browser viewport edge to edge, without a presentation container or device frame. The navigator floats above it and includes previous/next navigation, proposal names and counters, Desktop/Mobile views, research details, comparison, comments, saved elements and direction selection. Local previews keep review state in the browser and offer a copy/export summary to share with the agent.
 
-This repository contains skill instructions and a research source catalog. The agent builds a project-specific preview when the skill is used; there is no prebuilt application or hosted service in this repository.
+This repository contains skill instructions, a research source catalog and an optional dependency-free [preview shell](references/preview-shell.md). The shell reuses presentation controls, not product styling. The agent builds the actual project-specific designs; no hosted service is bundled.
 
 ## Install
 
@@ -50,6 +50,8 @@ Design Lab can coordinate installed design skills such as Refero Design, Impecca
 See the [source catalog](references/sources.md) and [preview requirements](references/presentation.md) for details. Examples are not endorsements of every design pattern in a gallery. Research findings should inform the specific audience and task.
 
 For new visual directions, the [research quality checks](references/research-quality.md) distinguish visual foundations from functional references and help prevent cosmetic variants from being presented as separate researched concepts. Full-page presentation applies from the first preview, without a separate lab masthead or bottom tray reducing the page.
+
+The [project material and feedback guidance](references/project-context.md) covers inspecting supplied assets, adapting selected reference traits into custom designs, and retaining feedback at the right scope. Project-specific taste and client material stay in the project; reusable lessons improve the skill.
 
 ## License
 

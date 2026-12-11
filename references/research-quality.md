@@ -46,6 +46,16 @@ Before investing in detailed code, sketch the composition with actual or represe
 
 There is no fixed reference quota or one-source-per-direction rule. Reuse a source where its role genuinely applies. A request for ten directions still requires ten defensible directions: do not stretch three references into ten names and claim equivalent research depth. Expand research to fill the missing visual foundations and disclose remaining gaps.
 
+## Choose typography for the direction
+
+When typography is open, compare plausible families with meaningfully different character before choosing. Derive candidates from the concept, observed references, audience and reading tasks, rather than a fixed shortlist reused across projects. An installed font or a recommendation from another skill is a candidate, not the automatic winner. Preserve explicit brand or user-approved type choices when the task calls for them.
+
+Judge candidates in a small rendered composition using representative headings, navigation, body copy and the project's actual language. For Greek, inspect lowercase and capitals, accents, punctuation, numerals and mixed Greek/Latin text at the intended sizes and weights. Character coverage alone does not establish a good visual fit. Check that the selected font actually loaded rather than judging a silent fallback, and confirm its license.
+
+Choose the family, hierarchy, weights, widths and spacing together. When presenting alternatives, let typography support their different premises; do not keep the same typographic system across every option merely because it is convenient. Reusing a family can be justified, and each individual direction should remain coherent: variety across concepts does not require multiple fonts on one page, random font rotation or a different family for every section. A font swap alone is not a new design direction.
+
+If the user rejects the typography, revisit the candidate selection and rendered treatment rather than carrying it into the next proposal by habit. Record the rejection at project scope; do not turn it into a universal font blacklist. Briefly explain the chosen candidate's fit and the meaningful tradeoff instead of presenting a long font catalog.
+
 ## Check that alternatives are actually different
 
 Compare proposals across composition, typographic structure, image strategy, content hierarchy and interaction model. Each should have an identifiable thesis that remains visible beyond the hero. Carry it into the relevant catalog, story, detail and footer treatments rather than attaching the same lower page to every option.

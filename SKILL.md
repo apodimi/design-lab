@@ -31,7 +31,7 @@ Return a concise research synthesis with specific reference links, what was obse
 
 For new visual directions or a substantial redesign, read [research quality and direction checks](references/research-quality.md) before implementation. Show the research synthesis before building proposals; a list of concept names or a set of generic product references is not a substitute for visual research. When the user requests many alternatives, research enough distinct visual foundations to support that breadth instead of multiplying a small set of layouts.
 
-For color, propose functional roles and actual values rather than loose swatches. Check contrast on the combinations used. For typography, check language coverage, including Greek when relevant, and font licensing before adopting a font.
+For color, propose functional roles and actual values rather than loose swatches. Check contrast on the combinations used. For typography, [compare candidates in context](references/research-quality.md#choose-typography-for-the-direction) rather than repeatedly defaulting to a familiar family. Check language coverage, including Greek when relevant, and font licensing before adopting a font.
 
 ## Present designs with a bottom navigator
 

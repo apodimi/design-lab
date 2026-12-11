@@ -6,7 +6,7 @@ A Codex skill for turning a design brief into researched, interactive website an
 
 1. Clarify the product, audience, primary actions, style and constraints; inspect supplied material and existing feedback.
 2. Research relevant live products, UX patterns, visual references, palettes and typography.
-3. Show the research synthesis, then build distinct proposals with explicit visual foundations.
+3. Turn observed details and their purpose into project-specific ideas; show the synthesis, then build proposals with explicit visual foundations.
 4. Present them in a runnable, full-page preview with a floating bottom navigator.
 5. Compare directions, record feedback and choose what to develop.
 
@@ -58,6 +58,8 @@ See the [source catalog](references/sources.md) and [preview requirements](refer
 For new visual directions, the [research quality checks](references/research-quality.md) distinguish visual foundations from functional references and help prevent cosmetic variants from being presented as separate researched concepts. Full-page presentation applies from the first preview, without a separate lab masthead or bottom tray reducing the page.
 
 The [project material and feedback guidance](references/project-context.md) covers inspecting supplied assets, adapting selected reference traits into custom designs, and retaining feedback at the right scope. Project-specific taste and client material stay in the project; reusable lessons improve the skill.
+
+Research should contribute ideas, not just styling references. The [observation-to-idea guidance](references/research-quality.md#turn-observations-into-ideas) connects an observed choice to its purpose and a useful transformation for the current brief. A brief provides context rather than automatically prescribing final assets: representative placeholders can demonstrate a design before finished content is available. If you choose to work section by section, the skill follows that pace.
 
 ## License
 

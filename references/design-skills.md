@@ -2,6 +2,17 @@
 
 Discover these skills in the host environment before using them. They are not bundled, required, or automatically installed by Design Lab. Their descriptions here are routing hints; the installed skill's own instructions determine its use. If absent, use available tools and this skill's core workflow.
 
+## Default routing
+
+Run this decision process for each design request, reusing current context. Apply the relevant available skills without waiting for the user to know or request their names. Scale application to the task: a small correction does not require full project research.
+
+- For a new visual direction or substantial redesign, use refero-design as the research methodology when installed. Live Refero tools are a separate capability; use its documented fallback when unavailable. Apply website-design-exploration when alternatives are needed, preserving the user's requested number and scope.
+- When navigation, content structure or visitor tasks need resolving, apply product-designer to the actual journey. When style, type, color or a specific UI/UX concern needs investigation, run the applicable ui-ux-pro-max search and assess the result. Do not silently adopt a generic generated design system.
+- When reusable components are relevant, use 21st-cli-use for available catalog searches and evaluate appropriate component demos. An existing interface or trivial edit may need no component search. Discovering a component does not choose the framework or authorize installation.
+- For implementation and interaction craft, apply relevant frontend-design and emil-design-eng guidance within the established visual direction. Use motion specialists only for purposeful motion work. For review, apply impeccable or web-design-guidelines as appropriate and follow their setup; a narrow fix needs a narrow review.
+
+These are decision routes, not a requirement to execute every skill. Preserve explicit-only invocation restrictions. When a relevant package or its tool is absent, use available research/craft capabilities and state material limitations. Do not auto-install skills or require novice users to assemble the skill stack. An unavailable integration is a fallback condition, not a reason to stop otherwise feasible work.
+
 ## Apply skills to decisions
 
 Choose skills by the unresolved decision. For substantial work, briefly state their roles; do not activate the full catalog or create parallel, conflicting visual authorities.

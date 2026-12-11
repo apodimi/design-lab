@@ -41,6 +41,8 @@ $design-lab Θέλω να σχεδιάσουμε μια landing page για τη
 
 Automatic discovery is enabled by default. Existing context is reused; you will be asked about decisions that are still missing.
 
+Describe the outcome in ordinary language, for example: "Help me design a neighborhood guide with individual shop pages." When the host selects Design Lab, it routes research, UI/UX, component and critique work to relevant available skills automatically; you do not need to supply a list of specialist skills. If the host does not select it automatically, invoke `$design-lab` once with the same request. Specialist packages are not bundled or auto-installed; missing integrations use the documented fallback.
+
 ## Capabilities and optional integrations
 
 For the complete workflow, the host agent needs web research, file creation, frontend implementation and browser preview capabilities. Follow the host's permissions and tool availability. If a capability is unavailable, the agent should explain the gap rather than claim research or preview verification it could not perform.
@@ -48,6 +50,8 @@ For the complete workflow, the host agent needs web research, file creation, fro
 Design Lab can coordinate installed design skills such as Refero Design, Impeccable, UI UX Pro Max and motion or accessibility specialists. See [optional integrations](references/design-skills.md). They are not included or required; the core workflow can run with the host's available tools. No paid accounts, MCP servers or API keys are bundled. Some research sources restrict access; use accessible alternatives where needed.
 
 The catalog covers live websites, identity and publishing, component demos, motion, typography, UX evidence and accessibility. Relevant specialist skills contribute concrete searches, decisions or reviews; naming a skill does not count as applying it. Reference evidence, project-specific composition checks and comparison of the rendered result against the intended direction support design quality without imposing a fixed aesthetic or source quota.
+
+The [default routing](references/design-skills.md#default-routing) makes specialist selection part of the workflow. [First use and continuity](references/first-use.md) covers capability gaps, reviewable deliverables, ordinary-language feedback and resuming work without repeating the brief.
 
 See the [source catalog](references/sources.md) and [preview requirements](references/presentation.md) for details. Examples are not endorsements of every design pattern in a gallery. Research findings should inform the specific audience and task.
 

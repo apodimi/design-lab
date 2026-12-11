@@ -1,6 +1,6 @@
 ---
 name: design-lab
-description: Clarify the design brief, research UX and visual references in depth, and present website or app design proposals in an interactive preview with a bottom navigator. Coordinate available design skills for design and redesign requests.
+description: Research and design websites or apps from an ordinary-language brief. Automatically select and apply relevant available design skills, synthesize visual and UX references, and present full-page interactive proposals with a bottom navigator.
 ---
 
 # Design Lab
@@ -43,10 +43,12 @@ Carry explicit presentation preferences forward through revisions. Full-page pre
 
 ## Use existing design skills
 
-Consult [available design skills](references/design-skills.md). Read the relevant skill instructions before applying them. Select skills by the actual task rather than loading the full catalog. Respect each skill's invocation rules, the user's chosen direction and the authorized scope.
+On each design request, automatically select and apply relevant available skills using the [default routing](references/design-skills.md#default-routing). The user describes the outcome; they do not need to name skills, libraries or research tools. Reuse known capabilities and already-read instructions when still current. Read selected skill instructions before applying them and respect their invocation rules, the user's direction and the authorized scope.
 
 For substantial design work, use the [skill application guidance](references/design-skills.md#apply-skills-to-decisions) to assign concrete roles. Execute relevant searches, tools or review workflows where available, inspect their results and show which decisions they informed. Listing skill names or reading entrypoints alone is not evidence that their workflow was applied. Keep one coherent visual direction when recommendations conflict.
 
-These skills are optional integrations, not bundled dependencies. Discover what is installed in the current environment. If an integration is missing, carry out the research and design workflow with available capabilities; do not claim to have used the missing skill. Do not install dependencies, buy access or change tool configuration without user authorization. If no browsing, rendering or file-generation capability is available, explain the concrete limitation and provide the useful portion that can be completed without inventing research or a working preview.
+Specialist packages are optional to install; routing and relevant application are the default behavior when they are available. Discover installed skills and distinguish them from working CLI/MCP access. If an integration is missing, carry out the research and design workflow with available capabilities and disclose material substitutions; do not ask the user to select technical substitutes or claim unavailable work was done. Do not install dependencies, buy access or change tool configuration without user authorization. If no browsing, rendering or file-generation capability is available, explain the concrete limitation and provide the useful portion that can be completed without inventing research or a working preview.
+
+For a first-time user or an unclear handoff, follow [first use and continuity](references/first-use.md). Keep the brief, next deliverable and consequential choices understandable without exposing internal orchestration.
 
 Use the research to inform the requested design work. Do not make a new approval gate mandatory for ordinary reversible work.

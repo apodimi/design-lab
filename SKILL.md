@@ -11,7 +11,7 @@ When invoked for design work, start a short conversation to understand what the 
 
 Wait for answers to questions that determine the brief before choosing a direction or starting the deep research. Continue independent inspection of existing project context while waiting. When the user has already supplied a complete brief, summarize that understanding instead of repeating questions. If the user delegates choices, make and state reasonable assumptions.
 
-Before choosing a visual direction, inspect available project assets and carry forward the user's feedback using [project material and feedback](references/project-context.md). Keep project-specific preferences in the project; generalize only the reusable method into the skill.
+Before choosing a visual direction, inspect available project context and carry forward the user's feedback using [project material and feedback](references/project-context.md). Use the brief to understand intent, audience and constraints; supplied examples and assets are not automatically mandatory production content. Use representative placeholders where they help demonstrate the design, respecting explicit requirements to use particular material. Keep project-specific preferences in the project; generalize only the reusable method into the skill.
 
 ## Research before design
 
@@ -25,7 +25,9 @@ When the user requests the source plan first, present the intended sources and t
 
 Distinguish visual inspiration, observed product patterns, UX research and accessibility requirements. A gallery example or UX heuristic alone does not establish that a design works for this project's users. Do not claim user testing has occurred from desk research.
 
-Return a concise research synthesis with specific reference links, what each contributes, and the proposed application to this project: layout, hierarchy, typography, color roles, navigation or interaction. Explain relevant tradeoffs. If sources are inaccessible or require unavailable account access, disclose the gap and use accessible alternatives; do not imply they were inspected.
+Turn research into project-specific ideas using [observation, purpose and transformation](references/research-quality.md#turn-observations-into-ideas). Look beyond whole-page styles and heroes: a footer, directory, detail view or small interaction can suggest a different role in this product. Propose useful opportunities without waiting for the user to invent every adaptation. Derive ideas from the brief and observed principles rather than copying the reference's section sequence, wording or feature set; select what belongs within scope.
+
+Return a concise research synthesis with specific reference links, what was observed, why it is useful and how it changes in this project. Include the strongest proposed ideas and relevant tradeoffs, not just source names or styling traits. If sources are inaccessible or require unavailable account access, disclose the gap and use accessible alternatives; do not imply they were inspected.
 
 For new visual directions or a substantial redesign, read [research quality and direction checks](references/research-quality.md) before implementation. Show the research synthesis before building proposals; a list of concept names or a set of generic product references is not a substitute for visual research. When the user requests many alternatives, research enough distinct visual foundations to support that breadth instead of multiplying a small set of layouts.
 

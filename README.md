@@ -47,6 +47,8 @@ For the complete workflow, the host agent needs web research, file creation, fro
 
 Design Lab can coordinate installed design skills such as Refero Design, Impeccable, UI UX Pro Max and motion or accessibility specialists. See [optional integrations](references/design-skills.md). They are not included or required; the core workflow can run with the host's available tools. No paid accounts, MCP servers or API keys are bundled. Some research sources restrict access; use accessible alternatives where needed.
 
+The catalog covers live websites, identity and publishing, component demos, motion, typography, UX evidence and accessibility. Relevant specialist skills contribute concrete searches, decisions or reviews; naming a skill does not count as applying it. Reference evidence, project-specific composition checks and comparison of the rendered result against the intended direction support design quality without imposing a fixed aesthetic or source quota.
+
 See the [source catalog](references/sources.md) and [preview requirements](references/presentation.md) for details. Examples are not endorsements of every design pattern in a gallery. Research findings should inform the specific audience and task.
 
 For new visual directions, the [research quality checks](references/research-quality.md) distinguish visual foundations from functional references and help prevent cosmetic variants from being presented as separate researched concepts. Full-page presentation applies from the first preview, without a separate lab masthead or bottom tray reducing the page.

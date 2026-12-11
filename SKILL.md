@@ -21,6 +21,8 @@ Research comparable products and relevant live experiences alongside curated gal
 
 Read [sources](references/sources.md) and select appropriate sources. Do not visit every source by default. Inspect actual reference pages and, for visual conclusions, their screenshots or rendered interfaces. Follow links to live products when useful to understand responsive layouts and interactions.
 
+When the user requests the source plan first, present the intended sources and their roles before browsing them. Separate live-site research, visual identity, component behavior and UX evidence. If they explicitly request coverage of the full catalog, track inspected, inaccessible and irrelevant sources honestly; visiting a homepage does not establish that its examples were studied.
+
 Distinguish visual inspiration, observed product patterns, UX research and accessibility requirements. A gallery example or UX heuristic alone does not establish that a design works for this project's users. Do not claim user testing has occurred from desk research.
 
 Return a concise research synthesis with specific reference links, what each contributes, and the proposed application to this project: layout, hierarchy, typography, color roles, navigation or interaction. Explain relevant tradeoffs. If sources are inaccessible or require unavailable account access, disclose the gap and use accessible alternatives; do not imply they were inspected.
@@ -42,6 +44,8 @@ Carry explicit presentation preferences forward through revisions. Full-page pre
 ## Use existing design skills
 
 Consult [available design skills](references/design-skills.md). Read the relevant skill instructions before applying them. Select skills by the actual task rather than loading the full catalog. Respect each skill's invocation rules, the user's chosen direction and the authorized scope.
+
+For substantial design work, use the [skill application guidance](references/design-skills.md#apply-skills-to-decisions) to assign concrete roles. Execute relevant searches, tools or review workflows where available, inspect their results and show which decisions they informed. Listing skill names or reading entrypoints alone is not evidence that their workflow was applied. Keep one coherent visual direction when recommendations conflict.
 
 These skills are optional integrations, not bundled dependencies. Discover what is installed in the current environment. If an integration is missing, carry out the research and design workflow with available capabilities; do not claim to have used the missing skill. Do not install dependencies, buy access or change tool configuration without user authorization. If no browsing, rendering or file-generation capability is available, explain the concrete limitation and provide the useful portion that can be completed without inventing research or a working preview.
 

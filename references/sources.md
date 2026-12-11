@@ -19,6 +19,36 @@ Catalog assembled on 2026-12-08. Select sources by task. Check availability at u
 | [Minimal Gallery](https://minimal.gallery/) | Minimal website references. |
 | [Fonts In Use](https://fontsinuse.com/) | Typography used in real projects. |
 | [Cosmos](https://www.cosmos.so/) | Visual discovery, colors and moodboards. |
+| [Hoverstat.es](https://www.hoverstat.es/) | Independent and alternative websites; follow live examples to examine navigation and interaction. |
+| [Curated](https://curated.design/) | Real websites and individual sections, searchable by industry and style. |
+
+## Identity, publishing and local context
+
+| Source | Research purpose |
+| --- | --- |
+| [The Brand Identity](https://the-brandidentity.com/) | Brand systems and project case studies; study identity across media, not just a website hero. |
+| [It's Nice That](https://www.itsnicethat.com/) | Graphic design, photography, publishing, cultural identity and digital projects. |
+| Project-specific primary sources | Supplied photographs, signage, objects, local archives, publications and authorized interviews. Verify provenance and permission; distinguish documentary evidence from visual inspiration. |
+
+For place-based work, inspect actual neighborhood, market, cultural and visitor-guide websites alongside galleries. Let the place's own material affect the result. Archived or rejected project directions are not new research; a user-requested reset supersedes their visual decisions.
+
+## Components and interaction craft
+
+| Source | Research purpose |
+| --- | --- |
+| [shadcn/ui](https://ui.shadcn.com/) | Adaptable components and blocks for search, filters, navigation and dialogs. |
+| [Radix UI](https://www.radix-ui.com/) | Component behavior, primitives, themes and accessibility foundations. |
+| [Base UI](https://base-ui.com/) | Unstyled component behavior for a project-specific interface. |
+| [React Aria](https://react-aria.adobe.com/) | Accessible component behavior, adaptive interactions and internationalization. |
+| [Aceternity UI](https://ui.aceternity.com/) | Interactive sections, photographic presentation and micro-interactions. |
+| [Magic UI](https://magicui.design/) | Animated components and effects; evaluate their purpose and fit. |
+| [React Bits](https://reactbits.dev/) | Creative components, text animation and interaction examples. |
+| [Codrops](https://tympanus.net/codrops/) | Live demos, creative-web case studies and implementation tutorials. |
+| [Motion](https://motion.dev/) | Examples of layout, gesture and transition behavior. |
+| [GSAP](https://gsap.com/) | Scroll, SVG and animation examples and implementation references. |
+| [MapLibre examples](https://maplibre.org/maplibre-gl-js/docs/examples/) | Geographic layers, selection and map interaction when the brief needs a map. |
+
+Use the existing 21st.dev catalog entry for component discovery as well as implementation. Inspect a relevant demo and its mobile/keyboard behavior before recommending adoption. Record what a component contributes, what needs adaptation and material licensing, account, performance or framework constraints. Discovery does not select a stack or authorize installing dependencies, purchasing access or copying third-party artwork. A component library does not establish the project's visual identity.
 
 ## UX evidence, principles and flows
 
@@ -50,6 +80,7 @@ Catalog assembled on 2026-12-08. Select sources by task. Check availability at u
 | [Typescale](https://typescale.com/) | Explore responsive type size hierarchies. |
 | [Google Fonts](https://fonts.google.com/) | Find fonts and check supported scripts and individual font licensing. Main page yielded no readable text during research; inspect specific font pages when needed. |
 | [Fonts In Use](https://fontsinuse.com/) | Study actual font applications in context. |
+| [TypeTogether](https://www.typetogether.com/) | Typeface families and multiscript design; check language support and licensing per family. |
 
 ## Accessibility
 

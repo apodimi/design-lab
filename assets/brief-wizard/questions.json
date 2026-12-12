@@ -1,0 +1,53 @@
+[
+  {"label":"The project","subtitle":"What are we making?","title":"What would you like to create?","text":"Tell us about your idea. A working title and a plain-language description are enough to begin.","fields":[
+    {"id":"name","label":"Project name","required":true,"placeholder":"A working title is fine"},
+    {"id":"product","label":"What are we designing?","type":"select","options":["Website","Web application","Mobile application","Other","Help me decide"]},
+    {"id":"startingPoint","label":"Where are we starting?","type":"select","options":["A completely new project","A redesign of something existing","An extension of an existing product"]},
+    {"id":"existingUrl","label":"Existing website or product URL","type":"url","conditional":"existing","placeholder":"https://"},
+    {"id":"description","label":"Describe the project","type":"textarea","required":true,"placeholder":"What is it, what does it offer, and why should it exist?"}
+  ]},
+  {"label":"Goals & people","subtitle":"Who is it for?","title":"Who are we helping, and how?","text":"The main goal will guide the structure, content and visual decisions. Include what visitors need as well as what you want the project to achieve.","fields":[
+    {"id":"goal","label":"What is the main goal?","type":"textarea","required":true,"placeholder":"What should this project achieve?"},
+    {"id":"audience","label":"Who will use it?","type":"textarea","required":true,"placeholder":"Who are they, what do they need, and what might make this difficult for them?"},
+    {"id":"action","label":"What is the most important thing a visitor should do?","type":"textarea","placeholder":"Find a place, make a booking, buy something, understand a service…"},
+    {"id":"success","label":"What would a successful result look like?","type":"textarea","placeholder":"A useful outcome or measure, if you have one"},
+    {"id":"secondaryGoals","label":"Any other goals or audiences?","type":"textarea"}
+  ]},
+  {"label":"Pages & features","subtitle":"Define the experience","title":"What needs to be part of it?","text":"Describe the experience in your own words. You do not need to know the final navigation or the technical implementation.","fields":[
+    {"id":"pages","label":"Pages or screens you expect to need","type":"textarea","placeholder":"List what you know. We can propose the structure."},
+    {"id":"journeys","label":"Key journeys or tasks","type":"textarea","placeholder":"For example: discover a business → view its details → find it on a map"},
+    {"id":"features","label":"Features and interactions","type":"textarea","placeholder":"Search, filters, maps, booking, forms, accounts, payments, editorial content…"},
+    {"id":"priorities","label":"What is essential, and what can wait?","type":"textarea"},
+    {"id":"directions","label":"How many initial design directions would you like?","type":"select","options":["Recommend a useful number","1 focused direction","3 directions","5 directions","10 directions","Another number — noted below"]},
+    {"id":"scopeNotes","label":"Anything else about the scope?","type":"textarea"}
+  ]},
+  {"label":"Content & brand","subtitle":"Bring your material","title":"What can we build with?","text":"Bring existing material and tell us what is still missing. We can use representative placeholders to explore the design, unless you require specific content.","assets":true,"fields":[
+    {"id":"brandStatus","label":"Do you have an existing visual identity?","type":"select","options":["Yes — keep it","Yes — it can evolve","Some elements, but no complete identity","No — we need to develop one"]},
+    {"id":"brandRules","label":"Brand rules or choices to preserve","type":"textarea","placeholder":"Logo use, approved fonts, colours, tone of voice or other requirements"},
+    {"id":"contentStatus","label":"How ready is the content?","type":"select","options":["Mostly ready","Partly ready","We need help creating it","Use placeholders for the initial concepts"]},
+    {"id":"languages","label":"Content languages","placeholder":"For example: English and Greek"},
+    {"id":"content","label":"What content will the product contain?","type":"textarea","placeholder":"Products, businesses, articles, events, services, histories, team profiles…"},
+    {"id":"assetLinks","label":"Links or workspace paths to existing material","type":"textarea","placeholder":"Brand guidelines, shared folders, images, copy documents or datasets"},
+    {"id":"media","label":"Image and media preferences","type":"textarea","placeholder":"Your own photography, archive material, stock, illustration, generated explorations…"},
+    {"id":"accuracy","label":"What must be factual or use specific supplied material?","type":"textarea","placeholder":"Required imagery, verified locations, historical claims, product specifications…"}
+  ]},
+  {"label":"References","subtitle":"Show us what you mean","title":"What caught your eye?","text":"Add sites, screens or components that interest you. Tell us what works in each one, what should change for your project, and what you want to avoid. References guide ideas; they do not prescribe a copy.","special":"references"},
+  {"label":"Look & feel","subtitle":"Set the creative direction","title":"How should the experience feel?","text":"Describe the character you want. Leave room for exploration wherever you do not have a preference.","fields":[
+    {"id":"feeling","label":"Words or descriptions for the desired feeling","type":"textarea","placeholder":"Think about the impression, pace, personality and atmosphere"},
+    {"id":"avoid","label":"What should we avoid?","type":"textarea","placeholder":"Aesthetics, patterns or past attempts that felt wrong — and why"},
+    {"id":"colour","label":"Colour preferences or restrictions","type":"textarea","placeholder":"Specific colours if you have them; otherwise we will explore"},
+    {"id":"typography","label":"Typography preferences","type":"textarea","placeholder":"A feeling, a reference, a required family — or leave open for comparison"},
+    {"id":"motion","label":"How much motion feels appropriate?","type":"select","options":["Recommend what serves the goal","Mostly static","Subtle transitions","Expressive motion in selected moments","A cinematic experience"]},
+    {"id":"accessibility","label":"Accessibility, readability or device needs","type":"textarea","placeholder":"Audience needs, mobile use, reduced motion, assistive technology or specific standards"}
+  ]},
+  {"label":"Delivery","subtitle":"Agree on the boundaries","title":"What should we deliver?","text":"Share practical constraints and the result you expect. Leave technical decisions open if you would like a recommendation.","fields":[
+    {"id":"deliverables","label":"Expected deliverables","type":"textarea","placeholder":"Full-page interactive concepts, a working website, mobile screens, a design system…"},
+    {"id":"platform","label":"Platform, stack or existing system","placeholder":"Leave open if you want a recommendation"},
+    {"id":"integrations","label":"Integrations and data sources","type":"textarea","placeholder":"CMS, booking system, shop, maps, APIs or existing backend"},
+    {"id":"seo","label":"Search and discoverability needs","type":"textarea","placeholder":"Locations, languages, topics or pages that people should find"},
+    {"id":"deadline","label":"Deadline or milestones","placeholder":"A date, a launch window, or flexible"},
+    {"id":"budget","label":"Budget or resource constraints","placeholder":"Optional"},
+    {"id":"constraints","label":"Other requirements or boundaries","type":"textarea","placeholder":"Hosting, privacy, licensing, research sources, scope exclusions or anything else"}
+  ]},
+  {"label":"Review & share","subtitle":"Your brief, ready to hand over","title":"A clear starting point for the design.","text":"Review your answers, then download the brief and share it with Design Lab. Open questions remain visible so the designer can make recommendations.","special":"review"}
+]

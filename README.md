@@ -4,15 +4,28 @@ A Codex skill for turning a design brief into researched, interactive website an
 
 ## Workflow
 
-1. Clarify the product, audience, primary actions, style and constraints; inspect supplied material and existing feedback.
+1. Clarify the product, audience, primary actions, style and constraints; inspect supplied material and existing feedback. An optional English-language browser wizard collects a new brief and references.
 2. Research relevant live products, UX patterns, visual references, palettes and typography.
 3. Turn observed details and their purpose into project-specific ideas; show the synthesis, then build proposals with explicit visual foundations.
 4. Present them in a runnable, full-page preview with a floating bottom navigator.
 5. Compare directions, record feedback and choose what to develop.
+6. Check substantial directions against the main user goal. Requested audits are delivered as PDFs with evidence and priorities.
 
 The preview fills the browser viewport edge to edge, without a presentation container or device frame. The navigator floats above it and includes previous/next navigation, proposal names and counters, Desktop/Mobile views, research details, comparison, comments, saved elements and direction selection. Local previews keep review state in the browser and offer a copy/export summary to share with the agent.
 
 This repository contains skill instructions, a research source catalog and an optional dependency-free [preview shell](references/preview-shell.md). The shell reuses presentation controls, not product styling. The agent builds the actual project-specific designs; no hosted service is bundled.
+
+## Browser brief wizard
+
+For a new project, the [brief wizard](references/brief-wizard.md) collects goals, audience, pages, journeys, content, brand material, references, visual preferences and delivery constraints. It starts blank and runs in English. It does not show a previous project's design or audit. Existing complete briefs and small revisions can continue without filling in the wizard.
+
+```sh
+node scripts/serve-brief.mjs --open
+```
+
+The local server prints its address and can open the browser. No npm installation is required to use the wizard. Drafts stay in the browser; attachments use IndexedDB. Download a ZIP containing the Markdown/JSON brief and available original files, then share it with the design agent. Downloading alone does not transmit information or start design work. Browser-storage restrictions and missing attachments are surfaced before handoff.
+
+Requested audits are a separate deliverable: a readable PDF with the reviewed version, method, screenshots, prioritised findings, recommendations and limitations. See [goal-focused review](references/goal-review.md). Project evidence and client assets remain in the project rather than becoming bundled skill defaults.
 
 ## Install
 

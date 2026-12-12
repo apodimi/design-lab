@@ -11,6 +11,8 @@ When invoked for design work, start a short conversation to understand what the 
 
 Wait for answers to questions that determine the brief before choosing a direction or starting the deep research. Continue independent inspection of existing project context while waiting. When the user has already supplied a complete brief, summarize that understanding instead of repeating questions. If the user delegates choices, make and state reasonable assumptions.
 
+For a browser-based intake, use the optional English-language [brief wizard](references/brief-wizard.md). It collects the project, goals, audience, scope, material, references and delivery needs before design begins. Keep known context and unresolved choices visible; do not make a user repeat a complete brief or complete a long form for a minor revision. This intake is separate from reviewing an existing design.
+
 Before choosing a visual direction, inspect available project context and carry forward the user's feedback using [project material and feedback](references/project-context.md). Use the brief to understand intent, audience and constraints; supplied examples and assets are not automatically mandatory production content. Use representative placeholders where they help demonstrate the design, respecting explicit requirements to use particular material. Keep project-specific preferences in the project; generalize only the reusable method into the skill.
 
 ## Research before design
@@ -42,6 +44,8 @@ Keep research findings concise and available alongside the preview, with source 
 For standalone previews, the optional [preview shell](references/preview-shell.md) supplies navigation, comparison and local review storage. Reuse its presentation mechanics when helpful; design the actual project pages independently. It is not a product theme or a substitute for the proposed interface.
 
 Carry explicit presentation preferences forward through revisions. Full-page presentation is the default from the first preview, not a refinement to defer until after visual design. If the user rejects the directions as generic or insufficiently researched, revisit the references and the decisions they support before generating more variants. If the user asks only for research, present the inspected references without changing the prototypes.
+
+For substantial directions, check the rendered hierarchy and important journeys against the primary user goal using [goal-focused review](references/goal-review.md). Scale the check to the work. When an audit is requested, deliver the findings as a visually verified PDF, distinguishing observations, expert interpretation, automated checks and participant evidence. The intake wizard is not the audit deliverable.
 
 ## Use existing design skills
 

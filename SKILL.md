@@ -23,6 +23,12 @@ Read user-supplied assets in their existing locations; do not move or delete the
 
 For substantial exploration, keep a short local handoff note identifying the brief, selected direction, preview entry point, framework target when known, component boundaries and custom behavior still requiring migration. Ignored previews are local working material; include only requested deliverables in an authorized handoff or publication.
 
+## Limit generated material and clean up after exploration
+
+Apply [asset retention and cleanup](references/asset-retention.md) during iteration, when directions are retired, and after the selected design has been handed off and verified. Reuse working assets and replace redundant captures rather than accumulating copies. Keep brief ownership, current uses and retention intent in the existing project notes when they are not obvious.
+
+Clean up known agent-generated, reproducible temporary files within the authorized workspace when they are no longer in use. Before removing design assets, check code, styles, data/CMS references and active previews; missing imports alone do not prove an asset is unused. Preserve user originals, selected runtime assets, required licenses and compact decision evidence. Keep uncertain candidates and explain the gap. Report actual space reclaimed and what remains; moving files into another local archive does not free disk space.
+
 ## Prototype for a framework handoff
 
 Plain HTML/CSS and small JavaScript interactions are suitable for fast standalone design exploration. Organize them around meaningful component boundaries, data and UI states so the selected design can move into the project’s framework, such as React or Vue. In an existing application, work in its stack directly unless the user requests an isolated prototype. Do not select or install a framework merely because a future migration is possible.

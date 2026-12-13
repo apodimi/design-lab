@@ -19,6 +19,8 @@ This repository contains skill instructions, a research source catalog and an op
 
 Generated project material stays inside `.design-lab/`, which the agent adds to the project’s `.gitignore`. Previews, case-specific tools, working media, research, screenshots and review exports belong there; existing user files remain in place. The project root stays available for the application.
 
+The [asset retention policy](references/asset-retention.md) keeps exploration from accumulating unnecessary files. Agents replace redundant captures, clean up reproducible temporary material, and check application, CMS and preview dependencies before removing unused design assets. User originals, selected runtime assets, licenses and concise decision evidence are preserved; uncertain candidates are reported and retained. Cleanup is part of the agent workflow, not an installed background service.
+
 HTML previews are temporary design prototypes with component, data and interaction boundaries that support a later React, Vue or existing-framework implementation. Once implementation is authorized, behavior moves into framework state, events and lifecycle rather than retaining global prototype scripts. Approved application code and required assets then move into the application’s normal source structure. This does not change the shared preview shell or require a framework for every prototype.
 
 ## Browser brief wizard

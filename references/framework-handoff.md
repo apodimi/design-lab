@@ -15,6 +15,8 @@ Keep project-specific exploration under the gitignored `.design-lab/` directory.
 
 The preview navigator is presentation infrastructure, separate from product components. Keep generated dependencies, caches and temporary exports under this workspace as well. If the project already uses an equivalent convention, reuse it only when the user asks; state its location and make sure generated material is ignored. Never relocate existing user files solely to enforce this convention.
 
+Use [asset retention and cleanup](asset-retention.md) to keep this workspace bounded. Generation and copying should have a purpose and a retention outcome; after a direction is retired or migration is verified, remove eligible temporary material rather than preserving every build, capture and working copy indefinitely. Preserve the selected assets and decision record.
+
 ## Define the boundaries before accumulating interactions
 
 Name the major product components by responsibility: for example Header, Directory, ShopCard, Map and Footer. These are examples, not mandatory sections. Keep repeated cards and shared navigation visually consistent. Store representative records in reusable data files or clearly separated data structures, instead of duplicating them in markup and controllers.

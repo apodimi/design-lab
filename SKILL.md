@@ -15,6 +15,26 @@ For a browser-based intake, use the optional English-language [brief wizard](ref
 
 Before choosing a visual direction, inspect available project context and carry forward the user's feedback using [project material and feedback](references/project-context.md). Use the brief to understand intent, audience and constraints; supplied examples and assets are not automatically mandatory production content. Use representative placeholders where they help demonstrate the design, respecting explicit requirements to use particular material. Keep project-specific preferences in the project; generalize only the reusable method into the skill.
 
+## Keep design exploration in its own workspace
+
+Before generating project-specific design material, create `.design-lab/` inside the project and add `.design-lab/` to the project’s `.gitignore`, preserving its existing entries. This folder contains all material generated or copied for the exploration: previews, case-specific tools, reference notes, downloaded or generated media, screenshots, feedback exports, audits and temporary build dependencies. Organize it using [the workspace and component handoff guide](references/framework-handoff.md); do not scatter these files or a separate prototype application across the project root.
+
+Read user-supplied assets in their existing locations; do not move or delete them without authorization. If a standalone preview requires working copies, put those copies under `.design-lab/`. Keep secrets out of the design workspace. When working on this skill itself, its own maintained examples and tools remain source files; this rule concerns artifacts generated for a user project.
+
+For substantial exploration, keep a short local handoff note identifying the brief, selected direction, preview entry point, framework target when known, component boundaries and custom behavior still requiring migration. Ignored previews are local working material; include only requested deliverables in an authorized handoff or publication.
+
+## Prototype for a framework handoff
+
+Plain HTML/CSS and small JavaScript interactions are suitable for fast standalone design exploration. Organize them around meaningful component boundaries, data and UI states so the selected design can move into the project’s framework, such as React or Vue. In an existing application, work in its stack directly unless the user requests an isolated prototype. Do not select or install a framework merely because a future migration is possible.
+
+Separate content from rendering and interaction logic, and keep product behavior separate from presentation controls. Avoid global state and document-wide selectors where they couple unrelated widgets. Capture relevant loading, empty, error, keyboard and reduced-motion behavior without building a speculative framework for a visual prototype.
+
+When the user asks to turn a selected prototype into an application, translate its behavior into that framework’s components, state, events and lifecycle with cleanup. Copying HTML into JSX or Vue templates while retaining global script loaders is not a completed migration. Keep public content, links and metadata available for SEO; isolate client behavior to interactive components. Reuse existing primitives and consider maintained libraries where they remove meaningful complexity; retain justified custom artwork and interactions.
+
+Before implementing a nontrivial component or interaction, research implementation options for the actual stack. Check native/framework capabilities and installed dependencies first, then inspect maintained library candidates and their primary documentation or demos. Compare relevant accessibility, framework/SSR compatibility, maintenance, licensing and integration cost. Record the choice and the meaningful custom behavior that remains in the handoff; do not reinvent standard dialogs, carousels, map bindings, export formats or persistence infrastructure by default. Scale this research to the change, and do not install dependencies without the user’s authorization.
+
+Move approved application code and required runtime assets from the design workspace into the application’s normal source structure during the authorized implementation. Preserve the approved appearance, and verify the actual user journeys after conversion. Do not move an existing application or rewrite the shared Design Lab tools merely to satisfy the preview-folder convention.
+
 ## Research before design
 
 After clarifying the brief, conduct in-depth research relevant to the product, audience, platform and requested scope. Use existing project context and user references. Preserve an established design system when the task calls for it. Scale research to the change; a small adjustment needs focused research rather than a full exploration.

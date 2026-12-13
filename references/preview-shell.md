@@ -4,7 +4,7 @@ Use this when local HTML pages are a suitable presentation surface. For an exist
 
 ## Set up
 
-1. Copy `assets/preview-shell/` into a project-owned preview directory.
+1. Copy `assets/preview-shell/` into `.design-lab/previews/` inside the project. Add `.design-lab/` to the project’s `.gitignore` without replacing existing entries; keep all case-specific preview assets and outputs under that workspace.
 2. Replace the entries in `config.js` with the actual proposals. Set a project/version-specific `storageKey` and stable direction IDs. Provide local page URLs, names, rationale, tradeoffs, palette roles, typography and inspected references as appropriate.
 3. Build the actual project pages independently. Replace the two clearly labeled shell examples; they are wiring demonstrations, not researched design directions. Remove the example file from the deliverable if unused.
 4. Include `preview-bridge.js` in each proposal page using the correct relative path. It adds bottom scroll clearance that follows the floating navigator's actual height. When opened alone, the bridge leaves the page unchanged. Review product-owned fixed actions separately so they do not overlap the navigator.

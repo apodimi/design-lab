@@ -15,6 +15,12 @@ The preview fills the browser viewport edge to edge, without a presentation cont
 
 This repository contains skill instructions, a research source catalog and an optional dependency-free [preview shell](references/preview-shell.md). The shell reuses presentation controls, not product styling. The agent builds the actual project-specific designs; no hosted service is bundled.
 
+## Project workspace and implementation handoff
+
+Generated project material stays inside `.design-lab/`, which the agent adds to the project’s `.gitignore`. Previews, case-specific tools, working media, research, screenshots and review exports belong there; existing user files remain in place. The project root stays available for the application.
+
+HTML previews are temporary design prototypes with component, data and interaction boundaries that support a later React, Vue or existing-framework implementation. Once implementation is authorized, behavior moves into framework state, events and lifecycle rather than retaining global prototype scripts. Approved application code and required assets then move into the application’s normal source structure. This does not change the shared preview shell or require a framework for every prototype.
+
 ## Browser brief wizard
 
 For a new project, the [brief wizard](references/brief-wizard.md) collects goals, audience, pages, journeys, content, brand material, references, visual preferences and delivery constraints. It starts blank and runs in English. It does not show a previous project's design or audit. Existing complete briefs and small revisions can continue without filling in the wizard.

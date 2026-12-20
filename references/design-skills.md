@@ -4,7 +4,7 @@ Discover these skills in the host environment before using them. They are not bu
 
 ## Default routing
 
-Run this decision process for each design request, reusing current context. Apply the relevant available skills without waiting for the user to know or request their names. Scale application to the task: a small correction does not require full project research.
+At the start of each new design or substantial redesign, read this routing, inspect the available skill catalog, and load and apply all relevant available skills before visual implementation, reusing current context. Assign each a concrete decision or workflow; do not wait for the user to name them. Scale application to the task: a small correction does not require full project research.
 
 - For a new visual direction or substantial redesign, use refero-design as the research methodology when installed. Live Refero tools are a separate capability; use its documented fallback when unavailable. Apply website-design-exploration when alternatives are needed, preserving the user's requested number and scope.
 - When navigation, content structure or visitor tasks need resolving, apply product-designer to the actual journey. When style, type, color or a specific UI/UX concern needs investigation, run the applicable ui-ux-pro-max search and assess the result. Do not silently adopt a generic generated design system.

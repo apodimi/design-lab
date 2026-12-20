@@ -4,10 +4,10 @@ A Codex skill for turning a design brief into researched, interactive website an
 
 ## Workflow
 
-1. Start in chat with one open English question about the project. Accept a brief in any language, ask only essential follow-ups and inspect existing material; the browser wizard is available on request.
+1. Start in chat with one open English question about the project. Accept a brief in any language, ask only essential follow-ups and inspect existing material; the browser wizard is available on request. Load relevant design skills, sources and team roles from the outset and map the complete experience before design work.
 2. Research relevant live products, UX patterns, visual references, palettes and typography.
 3. Turn observed details and their purpose into project-specific ideas; show the synthesis, then build proposals with explicit visual foundations.
-4. Present them in a runnable, full-page preview with a floating bottom navigator.
+4. Present the requested screens and flows in a runnable, full-page preview with a floating bottom navigator. Identify simulated, unimplemented and unverified states clearly.
 5. Compare directions, record feedback and choose what to develop.
 6. Check substantial directions against the main user goal. Requested audits are delivered as PDFs with evidence and priorities.
 

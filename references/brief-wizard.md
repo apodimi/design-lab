@@ -12,9 +12,9 @@ The user downloads `design-brief.zip` and supplies it to the agent in the design
 
 ## Collected information
 
-The eight editable steps cover project identity and starting point; goals, audience and primary action; screens, journeys, features and priorities; brand, content, languages and material; references and their intended role; visual preferences, typography, motion and accessibility; deliverables and constraints; and review/handoff.
+Three short sections cover the project and its audience and goal; existing material and optional inspiration; and deliverables or practical constraints. A final review enables export. Develop detailed flows, typography, colour, motion and technical choices through research and conversation, unless the user already has requirements.
 
-The four core details are name, description, main goal and audience. Optional answers remain open for recommendations. The user can revisit or skip steps and export an explicitly labelled draft with unresolved essentials. Avoid turning optional fields into requirements or importing a previous project's taste as a new default.
+The core details are name, description, main goal and audience, but every answer can remain open and the brief can be exported as a draft. Optional answers remain open for recommendations. The user can revisit or skip steps and export an explicitly labelled draft with unresolved essentials. Avoid turning optional fields into requirements or importing a previous project's taste as a new default.
 
 For references, collect what interested the user, why it is useful and what should change for their project. A reference can inform a footer, navigation, typography or interaction without determining the whole page. Accept an absence of references and research from the brief. Supplied material is context unless the user specifically requires its use; representative placeholders can support exploration.
 
@@ -28,4 +28,4 @@ Do not treat local drafts as backups or assume another person can see the answer
 
 ## Verification
 
-The portable browser check is `node scripts/check-brief.cjs` with Playwright available. It exercises empty intake, required fields, all steps on desktop and mobile, references, attachment persistence, Unicode ZIP packaging, exports, reset, invalid data and blocked storage. The standalone server is also exercised by the browser check. No real participant study is implied by these functional checks.
+The portable browser check is `node scripts/check-brief.cjs` with Playwright available. It exercises empty intake, required fields, all sections on desktop and mobile, references, attachment persistence, Unicode ZIP packaging, exports, reset, invalid data and blocked storage. The standalone server is also exercised by the browser check. No real participant study is implied by these functional checks.

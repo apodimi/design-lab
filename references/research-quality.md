@@ -38,6 +38,8 @@ Present a concise research synthesis with visible evidence or accessible links t
 
 Do not treat this as an automatic approval gate. If research-only or reference selection is the requested step, stop there. Otherwise continue within the authorized exploration scope after presenting the synthesis.
 
+When a user identifies a specific reference or element they like, inspect the exact rendered page and record the precise traits and their relationship (for example, whether navigation overlays a hero, contrast treatment, logo placement and image role), not just an adjective such as elegant. Carry the explicitly liked traits into the reference lock and compare the implemented view against them at desktop and mobile sizes. Explain any trait that cannot be reproduced or needs adaptation; do not silently substitute a generic approximation.
+
 For each proposed direction, record a compact reference lock before coding: the primary visual foundation, the principles to carry forward, what changes for this brief, bounded secondary influences, the media strategy and the meaningful difference from the other directions. This can live in the preview details or a project note; no extra document is required. A reference lock records the intended transformation; it is not an instruction to reproduce a source's layout.
 
 Use the [project material and feedback guidance](project-context.md) to turn those traits into a design for this brief. Show how the project's actual content changes the result. Inspecting more references does not replace that synthesis, and an approved interaction can be carried into an otherwise new visual direction.

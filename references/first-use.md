@@ -4,9 +4,9 @@ Use when helping a new user, starting a project or resuming after a handoff.
 
 ## An outcome is enough to start
 
-For a new or unclear project, introduce the process briefly in the user's language: "Tell me what you want to make and for whom; we'll map the important journeys, explore designs, review them together and develop the chosen direction if requested." Explain what the next deliverable actually is and that design previews can have simulated behavior.
+For a new or unclear project, ask in English: “What would you like to create? Tell me about your idea in as much or as little detail as you like.” The user may respond in any language. They can include the audience, goal, existing material or constraints if known, but should not have to decide everything in advance. Do not start a form or wizard unless the user asks for one.
 
-Collect only the decisions needed for the next step. Start with the product or page, its audience and main goal/action; ask for an identifying name or working label if needed. If known, ask together for key screens/journeys, existing site or assets, visual references, platform and constraints. Explain that references, brand assets and implementation details are optional if unavailable, and that the user can delegate choices. Ask a small grouped question rather than an exhaustive questionnaire; use the brief wizard only when it would help or is requested. Distinguish missing essentials from nice-to-have details, and allow a draft with explicit unresolved items. A complete existing brief should never be re-entered.
+Use the answer and existing context to identify the project and its goal. Ask a concise follow-up only if missing information materially blocks the next step. Otherwise state reasonable assumptions, research relevant sources already provided by the user or configured in the skill, and bring choices back as concrete recommendations. Do not ask the user to re-enter an existing brief or repeat known sources.
 
 Show a compact summary of known facts, assumptions, remaining decisions and the immediate next step. Clarify that supplying a brief is not permission to publish, buy services, change live systems or send messages. Respect a research-only or design-only request.
 

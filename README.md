@@ -4,7 +4,7 @@ A Codex skill for turning a design brief into researched, interactive website an
 
 ## Workflow
 
-1. Clarify the product, audience, primary actions, style and constraints; inspect supplied material and existing feedback. An optional English-language browser wizard collects a new brief and references.
+1. Start in chat with one open English question about the project. Accept a brief in any language, ask only essential follow-ups and inspect existing material; the browser wizard is available on request.
 2. Research relevant live products, UX patterns, visual references, palettes and typography.
 3. Turn observed details and their purpose into project-specific ideas; show the synthesis, then build proposals with explicit visual foundations.
 4. Present them in a runnable, full-page preview with a floating bottom navigator.
@@ -25,7 +25,7 @@ HTML previews are temporary design prototypes with component, data and interacti
 
 ## Browser brief wizard
 
-For a new project, the [brief wizard](references/brief-wizard.md) collects goals, audience, pages, journeys, content, brand material, references, visual preferences and delivery constraints. It starts blank and runs in English. It does not show a previous project's design or audit. Existing complete briefs and small revisions can continue without filling in the wizard.
+The default intake happens in the conversation. On request, the optional [brief wizard](references/brief-wizard.md) collects a short project brief, available material and practical constraints. It starts blank and runs in English; answers can be written in any language. Existing briefs and small revisions never require filling in the wizard.
 
 ```sh
 node scripts/serve-brief.mjs --open

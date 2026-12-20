@@ -1,9 +1,21 @@
 ---
 name: design-lab
-description: Research and design websites or apps from an ordinary-language brief. Automatically select and apply relevant available design skills, synthesize visual and UX references, and present full-page interactive proposals with a bottom navigator.
+description: Research, prototype and review websites or apps from an ordinary-language brief. Show interactive designs, journeys and relevant multidisciplinary coverage without committing to a particular platform.
 ---
 
 # Design Lab
+
+## Explain the journey and inputs
+
+At the start of a new or unclear engagement, explain in the user's language what the Lab will do next, what input is needed now, what is optional and how to provide it. Accept a natural-language brief; do not require a form. Reuse known answers and material. Use [brief and first-use flow](references/first-use.md) for a concise intake and the optional browser wizard for a substantial brief. Ask only questions that change the immediate outcome; proceed with clearly stated assumptions for delegated choices. Describe the actual handoff for any browser form; do not imply its local data reaches the agent automatically.
+
+## Cover the experience with the team
+
+For substantive exploration or review, apply the multidisciplinary roles and proportional coverage in [team and flow review](references/team-flow-review.md), using the bundled [Omada team](references/omada.md). The team is part of this skill and does not require a separate installation. One lead integrates decisions; independent agents are optional and used only when available, permitted and worthwhile. Do not claim independent review when performed by one agent. Do not turn a design brief into authorization for deployment, production changes, tracking or purchases.
+
+Show a navigable map of relevant screens, transitions and important states for multi-step experiences, linked to the actual preview where feasible. Make coverage and evidence understandable: inspected/tested, partial, outstanding or not applicable. A prototype, design assessment, automated check and live verification are distinct; never imply that backend, security, SEO or actual user testing has been verified from a mockup. Do not manufacture exhaustive scenarios or mark unexamined work complete.
+
+Scale research, specialist work, variants, artifacts and verification to impact and task scope. Reuse existing context, previews, components and prior evidence; recheck affected journeys after changes. Keep records compact and do not generate parallel applications or redundant reports. Never automatically delete user work, feedback, selected directions or assets. Do not claim a particular cost saving or complete security, search ranking or AI visibility.
 
 ## Clarify the brief first
 

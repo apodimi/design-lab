@@ -10,6 +10,10 @@ The optional [preview shell](preview-shell.md) implements these presentation mec
 
 ## Preview behavior
 
+For journeys involving multiple views, offer a compact flow map or list of screens and transitions accessible from the navigator or its details panel. Clicking an available step opens the corresponding screen/state; clearly mark simulated, unavailable or partial steps. Distinguish alternative directions from steps within a journey. Include meaningful success, empty, loading, error and permission states when applicable, not a blanket list for every view. The default preview stays full size. The map is a review aid and must not imply unimplemented backend behavior.
+
+When substantial multidisciplinary review is in scope, make a concise per-view coverage summary available alongside the map. Show relevant design, accessibility, structure, search/AI visibility, security and functional concerns with evidence and status as described in [team and flow review](team-flow-review.md). Link findings to their view or journey. A not-applicable status needs a short reason; an unexamined item remains outstanding. Do not expose confidential data or give a percentage claiming comprehensive assurance.
+
 - Render one proposal or preview step at a time, large enough to judge typography, spacing and hierarchy. Support scrolling for content taller than the viewport.
 - Use the full browser width and at least the full viewport height for the default preview. Remove default body margins and avoid presentation-level max-width wrappers, outer padding, cards, browser/device frames or fixed-height inset scroll containers. The proposed product may retain its own intentional content widths and spacing.
 - If an iframe is needed for isolation, make it borderless and fill the available viewport without a surrounding frame. Keep the navigator floating above the preview; do not shrink the page into a panel to make room for it. Provide bottom scroll clearance so the final content remains reachable above the navigator.
